@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/jobsearch.py:*)",
+      "Bash(py scripts/jobsearch.py:*)",
+      "Bash(python3 scripts/jobsearch.py:*)",
+      "WebSearch"
+    ],
+    "deny": [
+      "Read(./my/.env)",
+      "Edit(./my/.env)"
+    ]
+  }
+}

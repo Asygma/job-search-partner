@@ -1,0 +1,12 @@
+# The person's own files never leave their computer
+my/
+.env
+*.env
+
+# Local only
+.claude/settings.local.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+privacy-names.txt
